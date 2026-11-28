@@ -60,7 +60,7 @@ Growth rates are compound annual rates calculated from the rounded chart labels.
 | FDI by country of origin (top 10) | 2017–2023 | 70 |
 
 ## Project Workflow
-
+<https://github.com/bryan405/Strategic-Market-Entry-Assessment-Panama/blob/0d0f227341cc7ff4f8ca9304c54353f87db55e16/images/flow%20chart.png>
 
 
 
