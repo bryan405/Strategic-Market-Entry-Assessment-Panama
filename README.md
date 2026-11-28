@@ -142,7 +142,6 @@ The leading partner countries are the United States ($78M), Colombia ($68M), Bar
 ## Limitations
 
 - The analysis uses macroeconomic data. It does not measure consumer demand, competitors, prices or operating costs.
-- Several sector labels are cut off in the charts.
 - The data ends in different periods across datasets.
 - The cleaned data files and the Power BI file are not included here.
 
