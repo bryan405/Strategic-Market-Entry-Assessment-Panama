@@ -5,7 +5,6 @@ A Power BI analysis of Panama's economy to inform where and how Dajcom could ent
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811)
 ![DAX](https://img.shields.io/badge/DAX-0B5394)
 ![Power Query](https://img.shields.io/badge/Power%20Query%20(M)-217346)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **[Open the interactive Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZWM5MjIxOGQtNGQ0Yi00MzEyLWI1YjEtNzU3ZjgxZTJjYzk4IiwidCI6IjVmNTY2NGU1LWYzNjktNDliYi1hZjRjLWU0YTVkMmRmNTRhNyIsImMiOjJ9)**
 
