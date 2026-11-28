@@ -59,6 +59,11 @@ Growth rates are compound annual rates calculated from the rounded chart labels.
 | FDI by economic activity | 2017–2023 | 119 |
 | FDI by country of origin (top 10) | 2017–2023 | 70 |
 
+## Project Workflow
+
+
+
+
 ```mermaid
 flowchart LR
     A[INEC files] --> B[Clean and unpivot]
