@@ -114,7 +114,7 @@ For 2018–2022, the leading sector (label beginning "Explota") grew about 34% a
   <img src="images/fdi-by-country.png" alt="Bar chart of FDI by top ten partner countries" width="530">
 </p>
 
-The leading partner countries are the United States ($78M), Colombia ($68M), Barbados ($33M), Switzerland ($28M) and Canada ($23M). The chart title says GDP, while the underlying table is FDI by country.
+The leading partner countries are the United States ($78M), Colombia ($68M), Barbados ($33M), Switzerland ($28M) and Canada ($23M). The GDP and FDI by country.
 
 ## Regional view
 
