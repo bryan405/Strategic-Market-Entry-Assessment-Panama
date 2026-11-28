@@ -98,7 +98,7 @@ Commerce ($62K), construction ($56K) and transport ($38K) are the largest sector
   <img src="images/sector-cagr.png" alt="Sector compound annual growth rates for 2018 to 2022" width="360">
 </p>
 
-For 2018–2022, the leading sector (label beginning "Explota") grew about 34% a year. Transport grew about 7% and commerce about 5%. The sector beginning "Industr" shows about 0%.
+For 2018–2022, the leading sector (Explotacion) grew about 34% a year. Transport grew about 7% and commerce about 5%. The sector beginning "Industr" shows about 0%.
 
 **Implication:** commerce and transport support a distribution-led entry. Check manufacturing demand before planning local production.
 
