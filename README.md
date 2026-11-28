@@ -21,9 +21,9 @@ A Power BI analysis of Panama's economy to inform where and how Dajcom could ent
 
 - GDP fell from $59K in 2019 to $48K in 2020, then recovered to $68K in 2023.
 - Annual FDI in the dashboard rose every year, from $48M to $65M.
-- Commerce, construction and transport are the three largest sectors shown.
+- Commerce, construction and transport are the three largest sectors driving the economy.
 
-Growth rates are compound annual rates calculated from the rounded chart labels. Values use the dashboard's `K` and `M` units.
+Growth rates are compound annual rates calculated from the rounded chart labels. Values use the dashboard's are in millions and thousands.
 
 ## Contents
 
