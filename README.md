@@ -59,19 +59,11 @@ Growth rates are compound annual rates calculated from the rounded chart labels.
 | FDI by economic activity | 2017–2023 | 119 |
 | FDI by country of origin (top 10) | 2017–2023 | 70 |
 
+
 ## Project Workflow
 
 ![Strategic Market Entry Assessment Workflow](images/flow%20chart.png)
 
-
-
-```mermaid
-flowchart LR
-    A[INEC files] --> B[Clean and unpivot]
-    B --> C[Year, quarter and sector tables]
-    C --> D[DAX measures]
-    D --> E[Power BI dashboard]
-```
 
 [Methodology and data cleaning](docs/methodology-and-data-cleaning.pdf) · [Power Query and DAX code](docs/power-query-and-dax.pdf)
 
