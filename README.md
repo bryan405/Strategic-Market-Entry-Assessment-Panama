@@ -12,7 +12,6 @@ A Power BI analysis of Panama's economy to inform where and how Dajcom could ent
 
 ## Executive summary
 
-> This is a practice project. Dajcom is a fictional company used for the business scenario.
 
 **Recommendation: enter in phases, starting with import and distribution.** Validate product demand and costs before investing in a hub or local manufacturing.
 
