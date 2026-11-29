@@ -23,7 +23,7 @@ A Power BI analysis of Panama's economy to inform where and how Dajcom could ent
 - Annual FDI rose every year, from $48M to $65M.
 - Commerce, construction and transport are the three largest sectors driving the economy.
 
-Growth rates are compound annual rates calculated from the rounded chart labels. Values use the dashboard's are in millions and thousands.
+Growth rates are compound annual rates calculated from the rounded chart labels. Values use in the dashboard are in millions and thousands.
 
 ## Contents
 
